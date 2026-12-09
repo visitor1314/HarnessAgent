@@ -2,7 +2,6 @@
 
 Package versions are display metadata, not compatibility decisions. Adding an
 optional capability must not raise the protocol floor for unrelated features.
-See .agent/review-guide.md before changing this contract.
 """
 
 from __future__ import annotations

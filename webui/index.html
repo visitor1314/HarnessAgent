@@ -58,8 +58,7 @@
       }
 
       /* Work around iOS standalone's scroll-edge blur with a fixed color surface.
-         Keep this outside React's root for cold starts and route changes.
-         See docs/guides/ios-pwa-status-bar.md for the WebKit sampling contract. */
+         Keep this outside React's root for cold starts and route changes. */
       .pwa-status-bar-surface { display: none; }
       @supports (-webkit-touch-callout: none) and (background-clip: text) {
         @media (display-mode: standalone) {
